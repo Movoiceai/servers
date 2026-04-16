@@ -3,6 +3,10 @@
     "mcp-docs": {
       "type": "http",
       "url": "https://modelcontextprotocol.io/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest", "start"]
     }
   }
 }
